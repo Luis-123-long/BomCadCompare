@@ -1,0 +1,43 @@
+{
+  "version": 2,
+  "dgSpecHash": "J1AdnSOPenM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Liuyilong\\Desktop\\Doing_Project\\Compare\\BomCadCompare\\BomCadCompare.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Liuyilong\\.nuget\\packages\\bouncycastle.cryptography\\2.3.1\\bouncycastle.cryptography.2.3.1.nupkg.sha512",
+    "C:\\Users\\Liuyilong\\.nuget\\packages\\enums.net\\4.0.1\\enums.net.4.0.1.nupkg.sha512",
+    "C:\\Users\\Liuyilong\\.nuget\\packages\\extendednumerics.bigdecimal\\2025.1001.2.129\\extendednumerics.bigdecimal.2025.1001.2.129.nupkg.sha512",
+    "C:\\Users\\Liuyilong\\.nuget\\packages\\mathnet.numerics.signed\\5.0.0\\mathnet.numerics.signed.5.0.0.nupkg.sha512",
+    "C:\\Users\\Liuyilong\\.nuget\\packages\\microsoft.io.recyclablememorystream\\3.0.0\\microsoft.io.recyclablememorystream.3.0.0.nupkg.sha512",
+    "C:\\Users\\Liuyilong\\.nuget\\packages\\npoi\\2.7.2\\npoi.2.7.2.nupkg.sha512",
+    "C:\\Users\\Liuyilong\\.nuget\\packages\\sharpziplib\\1.4.2\\sharpziplib.1.4.2.nupkg.sha512",
+    "C:\\Users\\Liuyilong\\.nuget\\packages\\sixlabors.fonts\\1.0.1\\sixlabors.fonts.1.0.1.nupkg.sha512",
+    "C:\\Users\\Liuyilong\\.nuget\\packages\\sixlabors.imagesharp\\2.1.9\\sixlabors.imagesharp.2.1.9.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "包 \"SixLabors.ImageSharp\" 2.1.9 具有已知的 高 严重性漏洞，https://github.com/advisories/GHSA-2cmq-823j-5qj8",
+      "projectPath": "C:\\Users\\Liuyilong\\Desktop\\Doing_Project\\Compare\\BomCadCompare\\BomCadCompare.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Liuyilong\\Desktop\\Doing_Project\\Compare\\BomCadCompare\\BomCadCompare.csproj",
+      "libraryId": "SixLabors.ImageSharp",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    },
+    {
+      "code": "NU1902",
+      "level": "Warning",
+      "message": "包 \"SixLabors.ImageSharp\" 2.1.9 具有已知的 中 严重性漏洞，https://github.com/advisories/GHSA-rxmq-m78w-7wmc",
+      "projectPath": "C:\\Users\\Liuyilong\\Desktop\\Doing_Project\\Compare\\BomCadCompare\\BomCadCompare.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Liuyilong\\Desktop\\Doing_Project\\Compare\\BomCadCompare\\BomCadCompare.csproj",
+      "libraryId": "SixLabors.ImageSharp",
+      "targetGraphs": [
+        "net10.0-windows"
+      ]
+    }
+  ]
+}
