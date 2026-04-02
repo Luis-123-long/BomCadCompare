@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BomCadCompare")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+215d458906e7aa0a1f8f6fb5588517fa4d20fcda")]
 [assembly: System.Reflection.AssemblyProductAttribute("BomCadCompare")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BomCadCompare")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

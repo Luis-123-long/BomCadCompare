@@ -1,4 +1,5 @@
 using System;
+using System.Reflection;
 using System.Collections.Generic;
 using System.Globalization;
 using System.IO;
@@ -30,7 +31,13 @@ namespace BomCadCompare
 
         private bool _step2Done = false;
 
-        public MainWindow() { InitializeComponent(); }
+        public MainWindow()
+        {
+            InitializeComponent();
+            var ver = Assembly.GetExecutingAssembly().GetName().Version;
+            string verStr = ver != null ? $"{ver.Major}.{ver.Minor}.{ver.Build}" : "1.0.0";
+            Title = $"BOM / CAD / 程序 对比工具  v{verStr}";
+        }
 
         #region File Selection
         private void BtnSelectCad_Click(object sender, RoutedEventArgs e)
