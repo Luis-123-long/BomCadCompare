@@ -84,7 +84,7 @@ namespace BomCadCompare.Services
                 var rec = new CadRecord { Designator = des };
                 if (colCenterX >= 0) rec.CenterX = GetCellDouble(row.GetCell(colCenterX));
                 if (colCenterY >= 0) rec.CenterY = GetCellDouble(row.GetCell(colCenterY));
-                if (colLayer >= 0) rec.Layer = GetCellString(row.GetCell(colLayer)).Trim();
+                if (colLayer >= 0) rec.Layer = NormalizeLayer(GetCellString(row.GetCell(colLayer)).Trim());
                 records.Add(rec);
             }
             return records;
@@ -145,7 +145,7 @@ namespace BomCadCompare.Services
                 if (colCenterY >= 0 && colCenterY < parts.Length)
                     rec.CenterY = ParseDouble(parts[colCenterY]);
                 if (colLayer >= 0 && colLayer < parts.Length)
-                    rec.Layer = parts[colLayer].Trim().Trim('"');
+                    rec.Layer = NormalizeLayer(parts[colLayer].Trim().Trim('"'));
                 records.Add(rec);
             }
             return records;
@@ -547,6 +547,19 @@ namespace BomCadCompare.Services
         #endregion
 
         #region Helpers
+
+        /// <summary>
+        /// 统一 Layer 名称: "Top" → "TopLayer", "Bottom" → "BottomLayer"
+        /// 兼容不同 Altium Pick and Place 导出格式
+        /// </summary>
+        private string NormalizeLayer(string layer)
+        {
+            if (layer.Equals("Top", StringComparison.OrdinalIgnoreCase))
+                return "TopLayer";
+            if (layer.Equals("Bottom", StringComparison.OrdinalIgnoreCase))
+                return "BottomLayer";
+            return layer;
+        }
 
         private string[] SplitDesignators(string cell)
         {
